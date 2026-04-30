@@ -1,0 +1,95 @@
+.righteous-regular {
+  font-family: "Righteous", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.applications-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+.applications-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.application-card {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  padding: 25px;
+  transition: box-shadow 0.3s ease;
+}
+
+.application-card:hover {
+  box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.app-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+}
+
+.app-position {
+  font-size: 1.25rem;
+  margin: 0;
+  color: #000;
+}
+
+.app-company {
+  color: #666;
+  margin: 5px 0 0 0;
+}
+
+/* Badges de Estado */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.status-success { background: #e6fcf5; color: #0ca678; }
+.status-warning { background: #fff9db; color: #f08c00; }
+.status-danger { background: #fff5f5; color: #fa5252; }
+.status-neutral { background: #f1f3f5; color: #495057; }
+
+.app-card-body {
+  border-top: 1px solid #f8f8f8;
+  padding-top: 15px;
+}
+
+.app-date {
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 10px;
+}
+
+.app-message {
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.5;
+}
+
+.btn-action-primary {
+  margin-top: 20px;
+  width: 100%;
+  padding: 10px;
+  background: #000;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
